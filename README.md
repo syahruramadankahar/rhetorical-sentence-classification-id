@@ -37,8 +37,6 @@ EKSPERIMEN FINAL STKI/
 └── README.md                                       # Dokumentasi proyek
 ```
 
-*(Catatan: Saat `eksperimen.ipynb` dijalankan, 4 file gambar grafik `.png` yaitu `distribusi_kelas_6543.png`, `grafik_perbandingan_imbalanced.png`, `grafik_perbandingan_eksperimen.png`, dan `confusion_matrix_terbaik.png` akan otomatis terbentuk di folder utama proyek.)*
-
 ## 2. Dataset
 
 ### Sumber dan Alur Penyaringan
